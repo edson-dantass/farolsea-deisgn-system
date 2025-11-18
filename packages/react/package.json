@@ -1,0 +1,26 @@
+{
+  "name": "@farolsea/react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./dist/index.js",
+  "module": "./dist/index.cjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.tsx --dts --format cjs,esm --external react",
+    "dev": "tsup src/index.tsx --dts --format cjs,esm --external react --watch",
+    "lint": "eslint src/**/*.ts* --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@farolsea/eslint-config": "*",
+    "@farolsea/tokens": "*",
+    "@farolsea/ts-config": "*",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@farolsea/tokens",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.cjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format cjs,esm",
+    "dev": "tsup src/index.ts --dts --format cjs,esm --watch" ,
+    "lint": "eslint src/**/*.ts* --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@farolsea/ts-config": "*",
+    "@farolsea/eslint-config": "*",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}

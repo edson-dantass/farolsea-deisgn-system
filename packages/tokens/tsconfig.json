@@ -1,0 +1,4 @@
+{
+  "extends": "@farolsea/ts-config/base.json",
+  "include": ["src"],
+}
